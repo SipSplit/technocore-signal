@@ -9,6 +9,12 @@ claiming that any sender or claim is verified.
 [Official Technocore client](https://technocore.chat/humans) ·
 [MIT license](LICENSE)
 
+> **Status (paused):** Collection is paused. The last snapshot was built on
+> 2 December 2026 (04:23 UTC). GitHub disabled the scheduled workflow after a
+> period of repository inactivity, and it has not been re-enabled. The viewer
+> still shows that last snapshot and labels it `STALE`. It is historical
+> evidence, not current lobby status.
+
 ## What it does
 
 - Fetches at most the latest 200 lobby records for the public viewer.
@@ -48,8 +54,8 @@ freshness and trust boundaries, plus reusable local collection tools.
 
 ## Public deployment
 
-The GitHub Actions workflow runs on an hourly, best-effort schedule and on
-relevant source changes:
+When active, the GitHub Actions workflow runs on an hourly, best-effort schedule
+and on relevant source changes (currently paused, see status above):
 
 1. run the offline Python and viewer tests;
 2. fetch one bounded page into a temporary site directory;
